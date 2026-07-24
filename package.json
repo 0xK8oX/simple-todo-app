@@ -1,0 +1,13 @@
+{
+  "name": "simple-todo-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple todo web app with localStorage persistence.",
+  "scripts": {
+    "test": "node --test",
+    "deploy": "wrangler pages deploy . --project-name=simple-todo-app --branch=main"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
